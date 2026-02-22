@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+/* Navbar Styling */
+
+nav {
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    padding: 10px;
+}
+
+nav .logo img {
+    width: 100px;
+}
+
+nav .navItems ul {
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav .navItems ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav .toggle {
+    position: fixed;
+    right: 15px;
+    visibility: hidden;
+}
+
+@media screen and (max-width: 546px){
+    nav .toggle {
+        visibility: visible;
+    }
+    nav .navItems {
+        visibility: hidden;
+    }
+}
+
+/* Navbar Styling */
+
+/* Carousel Styling */
+.carousel-cell {
+    height: 500px;
+    width: 66%;
+    background-size: cover;
+    background-position: center center;
+}
+/* Carousel Styling */
+
+/* Footer Styling */
+
+.footer {
+    padding: 25px;
+    margin-top: 100px;
+    color: white;
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+/* Footer Styling */
+
+
+/* Services Styling */
+
+.services {
+    padding: 25px;
+}
+
+.servicesContainer {
+    display: flex;
+    gap: 25px;
+}
+
+.servicesContainer .service {
+    background-color: black;
+    padding: 35px;
+    border-radius: 10px;
+    color: white;
+}
+
+
+/* Services Styling */
+
+/* Contact Styling */
+
+
+
+.form-container {
+    display: flex;
+    justify-content: center;
+}
+
+.form-container form {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+}
+
+.form-container form h1 {
+    width: 600px;
+    margin-top: 20px;
+    line-height: 2;
+    text-align: center;
+}
+
+.form-container form input {
+    min-width: 290px;
+    max-width: 290px;
+    min-height: 40px;
+    max-height: 40px;
+    border: none;
+    outline: none;
+    margin-bottom: 30px;
+    border-bottom: 1px solid lightgray;
+}
+
+.form-container form #lastname,
+.form-container form #mobile {
+    margin-left: 12px;
+}
+
+.form-container form #messageBox {
+    min-width: 600px;
+    max-width: 600px;
+    min-height: 150px;
+    max-height: 150px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid lightgray;
+}
+
+.form-container form .btn-container #button {
+    background-color: black;
+    color: white;
+    min-width: 150px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.form-container form .btn-container {
+    margin: auto;
+}
+
+
+/* Contact Styling */
+
+/* About Styling */
+
+.about {
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about .content {
+    margin-left: 200px;
+}
+
+/* About Styling */

@@ -1,0 +1,17 @@
+* {
+    background-color: grey;
+    color: black;
+    font-size: 25px;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+
+#main {
+    /* background-color: black; */
+    border: 5px solid black;
+    width: 400px;
+    height: 600px;
+    /* margin: 200px; */
+    padding: 50px;
+}

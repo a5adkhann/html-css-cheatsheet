@@ -1,0 +1,14 @@
+body {
+    background-color: bisque;
+}
+@media screen and  (max-width: 500px) {
+    body {
+        color: aqua;
+        font-size: 50px;
+    }
+}
+@media screen and (orientation:landscape) {
+body {
+    color: brown;
+}
+}

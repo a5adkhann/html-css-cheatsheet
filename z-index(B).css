@@ -1,0 +1,21 @@
+div.box {
+   position: relative;
+   top: 40px;
+   left: 20px; 
+}
+
+.box .content {
+    position: absolute;
+    border: 3px solid white;
+    top: 200px;
+    width: 200px;
+    left: 400px;
+    z-index: 2;
+    padding: 25px;
+    color: white;
+}
+
+.box .img {
+    position: absolute;
+    z-index: 1;
+}

@@ -1,0 +1,26 @@
+.boxes {
+    border: 5px solid red;
+    width: 800px;
+    height: 600px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.box {
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+}
+@media screen and (max-width: 480px) {
+    .boxes {
+        flex-direction: column;
+        gap: 20px;
+        width: 400px;
+    }
+    .box {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+    }
+}

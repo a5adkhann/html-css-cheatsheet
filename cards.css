@@ -1,0 +1,35 @@
+* {
+    color: white;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+    display: flex;
+    gap: 150px;
+    margin-left: 40px;
+    margin-top: 200px;
+}
+.card1 {
+    background-color: black;
+    width: 250px;
+    height: 400px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.card2 {
+    background-color: black;
+    width: 250px;
+    height: 400px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.card3 {
+    background-color: black;
+    width: 250px;
+    height: 400px;
+    padding: 25px;
+    border-radius: 15px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions in CSS (B)</title>
+    <style>
+        div.container {
+            background-color: aqua;
+            width: 600px;
+            height: 500px;
+        }
+        div.box {
+            background-color: black;
+            width: 150px;
+            height: 150px;
+            transition: transform 4s ease-out 2s;
+            /* transition-property: transform;
+            transition-duration: 4s;
+            transition-timing-function: ease-out;
+            transition-delay: 2s; */
+        }
+        .box:hover {
+            /* transform: translateX(100px) translateY(100px); */
+            transform: rotate(45deg);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>
